@@ -59,10 +59,10 @@ flutter_launcher_icons:
    image_path: "assets/icon/app_icon.png"
 
 flutter_native_splash:
-  color: "#0EA5E9"
+  color: "#FFFFFF"
   image: assets/icon/splash_logo.png
   android_12:
-    color: "#0EA5E9"
+    color: "#FFFFFF"
     image: assets/icon/splash_logo.png
 
   # The "flutter_lints" package below contains a set of recommended lints to
